@@ -1,5 +1,3 @@
-# RMV Ideation
-
 ## Problem Statement
 
 Historically, local businesses have limited resources when it comes to creating an online menu. This can be due to limited technical ability, financial budgeting, or time. As a result, many lean on paper menus. 
