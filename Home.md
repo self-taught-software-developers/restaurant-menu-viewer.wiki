@@ -1,0 +1,1 @@
+Welcome to the Restaurant Menu Viewer Wiki!
