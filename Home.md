@@ -1,0 +1,1 @@
+Welcome to the Restaurant Menu Viewer wiki! Here you'll find useful information to help you with the project.
